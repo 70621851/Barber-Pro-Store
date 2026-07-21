@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barber Pro Store | Tu estilo comienza con los mejores productos</title>
+  <meta name="description" content="Barber Pro Store - La mejor tienda de productos de barbería y cuidado masculino en Bagua Grande, Amazonas. Pomadas, aceites, cera, máquinas y kits. WhatsApp 900055345.">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <i class="fas fa-cut"></i>
+        <span>BARBER <span class="gold-text">PRO STORE</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li><a href="#catalogo">Productos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto & Ubicación</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn-icon-cart" id="cart-btn" title="Ver Carrito">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+
+        <a href="https://wa.me/51900055345?text=Hola%20Barber%20Pro%20Store,%20quisiera%20consultar%20por%20sus%20productos" target="_blank" class="btn-header-wa">
+          <i class="fab fa-whatsapp"></i> 900055345
+        </a>
+
+        <button class="mobile-toggle" id="mobile-toggle">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-crown"></i> Tienda Oficial & Barbería VIP en Bagua Grande
+      </div>
+      <h1 class="hero-title">
+        BARBER <span class="gold-text">PRO STORE</span>
+      </h1>
+      <p class="hero-slogan">
+        "Tu estilo comienza con los mejores productos"
+      </p>
+      
+      <div class="hero-buttons">
+        <a href="#catalogo" class="btn-primary">
+          <i class="fas fa-store"></i> Ver Catálogo
+        </a>
+        <a href="https://wa.me/51900055345?text=Hola%20Barber%20Pro%20Store!%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20directo." target="_blank" class="btn-wa-large">
+          <i class="fab fa-whatsapp"></i> Comprar por WhatsApp
+        </a>
+      </div>
+
+      <div class="hero-features">
+        <div class="feature-box">
+          <i class="fas fa-truck-fast"></i>
+          <div>
+            <h4>Envío Rápido</h4>
+            <p>Entrega local e inmediata</p>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <i class="fas fa-certificate"></i>
+          <div>
+            <h4>100% Originales</h4>
+            <p>Marcas Barber Premium</p>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <i class="fas fa-headset"></i>
+          <div>
+            <h4>Atención Personalizada</h4>
+            <p>Asesoría en estilo masculino</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section class="catalog-section" id="catalogo">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag"><i class="fas fa-box-open"></i> Catálogo Exclusivo</span>
+        <h2 class="section-title">NUESTROS <span class="gold-text">PRODUCTOS</span></h2>
+        <p class="section-subtitle">Descubre nuestra selección de productos profesionales para el cuidado del cabello, barba y equipamiento barber.</p>
+      </div>
+
+      <div class="catalog-controls">
+        <div class="search-bar">
+          <i class="fas fa-search"></i>
+          <input type="text" id="search-input" placeholder="Buscar pomada, aceite, máquina, etc...">
+        </div>
+
+        <div class="filter-tabs">
+          <button class="tab-btn active" data-category="all">Todos</button>
+          <button class="tab-btn" data-category="hair">Cabello</button>
+          <button class="tab-btn" data-category="beard">Barba & Bigote</button>
+          <button class="tab-btn" data-category="tools">Herramientas</button>
+          <button class="tab-btn" data-category="kits">Kits & Promos</button>
+        </div>
+      </div>
+
+      <!-- Grid dynamically rendered via app.js -->
+      <div class="products-grid" id="products-grid"></div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section" id="servicios">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag"><i class="fas fa-scissors"></i> Barbería Presencial</span>
+        <h2 class="section-title">SERVICIOS DE <span class="gold-text">CORTE & CORTE DE BARBA</span></h2>
+        <p class="section-subtitle">Visítanos en nuestra sede física en Bagua Grande y vive una experiencia de barbería de primera clase.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-user-ninja"></i></div>
+          <h3>Corte de Cabello VIP</h3>
+          <p>Asesoría de visajismo, corte personalizado a tijera o máquina, lavado y peinado con pomada premium.</p>
+          <div class="service-price">S/ 25.00</div>
+          <a href="https://wa.me/51900055345?text=Deseo%20reservar%20un%20turno%20para%20Corte%20VIP" target="_blank" class="btn-secondary" style="width:100%; justify-content:center;">
+            <i class="fab fa-whatsapp"></i> Reservar Cita
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-beard"></i></div>
+          <h3>Perfilado & Rituales de Barba</h3>
+          <p>Toalla caliente ritual con aceites esenciales, delineado a navaja y tratamiento hidratante.</p>
+          <div class="service-price">S/ 20.00</div>
+          <a href="https://wa.me/51900055345?text=Deseo%20reservar%20un%20turno%20para%20Ritual%20de%20Barba" target="_blank" class="btn-secondary" style="width:100%; justify-content:center;">
+            <i class="fab fa-whatsapp"></i> Reservar Cita
+          </a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-gem"></i></div>
+          <h3>Combo Barber Pro (Corte + Barba)</h3>
+          <p>La experiencia completa: corte estilizado, diseño de barba a navaja y mascarilla relajante facial.</p>
+          <div class="service-price">S/ 40.00</div>
+          <a href="https://wa.me/51900055345?text=Deseo%20reservar%20el%20Combo%20Barber%20Pro" target="_blank" class="btn-primary" style="width:100%; justify-content:center;">
+            <i class="fab fa-whatsapp"></i> Reservar Cita VIP
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section -->
+  <section class="contact-section" id="contacto">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag"><i class="fas fa-map-marker-alt"></i> Visítanos</span>
+        <h2 class="section-title">UBICACIÓN & <span class="gold-text">CONTACTO</span></h2>
+        <p class="section-subtitle">Estamos ubicados en Bagua Grande, Amazonas. Haz tu pedido online o visítanos directamente en la tienda.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info Details -->
+        <div class="contact-info-card">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marked-alt"></i></div>
+            <div class="contact-text">
+              <h4>Dirección</h4>
+              <p>Jr.Javier Prado - Morerilla Alta - Bagua Grande, Amazonas</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div class="contact-text">
+              <h4>WhatsApp Directo</h4>
+              <p><a href="https://wa.me/51900055345" target="_blank">+51 900055345</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-text">
+              <h4>Horario de Atención</h4>
+              <p>Lunes a Sábado: 9:00 AM - 8:00 PM<br>Domingos: 9:00 AM - 2:00 PM</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="contact-text">
+              <h4>Garantía de Calidad</h4>
+              <p>Asesoramiento personalizado en cada compra y prueba de producto en tienda.</p>
+            </div>
+          </div>
+
+          <div style="margin-top: 24px;">
+            <a href="https://wa.me/51900055345?text=Hola,%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20su%20ubicaci%C3%B3n" target="_blank" class="btn-wa-large" style="width: 100%; justify-content: center;">
+              <i class="fab fa-whatsapp"></i> Escribir por WhatsApp ahora
+            </a>
+          </div>
+        </div>
+
+        <!-- Map / Card Visual -->
+        <div class="map-card">
+          <div>
+            <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: #fff; margin-bottom: 8px;">
+              <i class="fas fa-store-alt gold-text"></i> Nuestra Tienda en Bagua Grande
+            </h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">
+              Encuentra la mejor gama de cosmética masculina, navajas, máquinas profesionales y aceites de barba en Morerilla Alta.
+            </p>
+          </div>
+
+          <div class="map-placeholder">
+            <i class="fas fa-location-dot"></i>
+            <span style="font-weight: 700; color: #fff; font-size: 1.1rem;">Jr. Javier Prado - Morerilla Alta</span>
+            <span style="font-size: 0.85rem; color: var(--gold-light);">Bagua Grande - Amazonas - Perú</span>
+            <a href="https://maps.google.com/?q=Jr.+Javier+Prado+Bagua+Grande+Amazonas" target="_blank" class="btn-secondary" style="margin-top: 10px; font-size: 0.85rem; padding: 8px 18px;">
+              <i class="fas fa-directions"></i> Abrir en GPS / Mapas
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide-in Cart Drawer -->
+  <div class="cart-drawer-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag gold-text"></i> Tu Carrito de Compras</h3>
+      <button class="cart-close-btn" id="cart-close">&times;</button>
+    </div>
+
+    <div class="cart-body" id="cart-body">
+      <!-- Items dynamically injected -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total:</span>
+        <span class="cart-total-amount" id="cart-total">S/ 0.00</span>
+      </div>
+
+      <button class="btn-wa-large" onclick="sendCartWhatsApp()" style="width: 100%; justify-content: center;">
+        <i class="fab fa-whatsapp"></i> Realizar Pedido por WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="logo" style="margin-bottom: 16px;">
+            <i class="fas fa-cut"></i>
+            <span>BARBER <span class="gold-text">PRO STORE</span></span>
+          </a>
+          <p style="font-size: 0.9rem; margin-bottom: 20px;">
+            Tu estilo comienza con los mejores productos. La tienda de barbería preferida en Bagua Grande, Amazonas.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/51900055345" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#catalogo">Catálogo de Productos</a></li>
+            <li><a href="#servicios">Servicios Barbería</a></li>
+            <li><a href="#contacto">Contacto & Ubicación</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Categorías</h4>
+          <ul class="footer-links">
+            <li><a href="#catalogo">Cuidado del Cabello</a></li>
+            <li><a href="#catalogo">Aceites de Barba</a></li>
+            <li><a href="#catalogo">Máquinas & Clippers</a></li>
+            <li><a href="#catalogo">Kits Completos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto Directo</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 8px;"><i class="fas fa-phone-alt gold-text"></i> WhatsApp: 900055345</p>
+          <p style="font-size: 0.9rem; margin-bottom: 8px;"><i class="fas fa-map-marker-alt gold-text"></i> Jr.Javier Prado - Morerilla Alta</p>
+          <p style="font-size: 0.9rem;"><i class="fas fa-globe gold-text"></i> Bagua Grande - Amazonas</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Barber Pro Store. Todos los derechos reservados. | Tu estilo comienza con los mejores productos.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App Script -->
+  <script src="app.js"></script>
+</body>
+</html>
